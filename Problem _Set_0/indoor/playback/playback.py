@@ -1,3 +1,0 @@
-#change white space to ...
-text=input("text:\n")
-print(text.replace(" ","..."))
