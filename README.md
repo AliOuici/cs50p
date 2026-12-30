@@ -18,6 +18,7 @@ My solutions to the CS50P problem sets, with notes on how I solved each one.
 - `50` prints `50`
 
 **What I learned:** string methods are called with a dot after the variable, and `input()` always returns a string.
+
 ### Playback Speed
 **Problem:** Prompt the user for text and print it with each space replaced by `...`.
 
@@ -32,6 +33,7 @@ My solutions to the CS50P problem sets, with notes on how I solved each one.
 - `CS50` prints `CS50`
 
 **What I learned:** `.replace()` takes two arguments, the old text and the new text, and it returns a new string instead of changing the original.
+
 ### Making Faces
 **Problem:** Convert `:)` and `:(` in the user's text into emoji faces.
 
@@ -46,3 +48,19 @@ My solutions to the CS50P problem sets, with notes on how I solved each one.
 - `:) :(` prints `🙂 🙁`
 
 **What I learned:** a function takes a value, works on it, and sends the result back with `return`.
+
+### Einstein
+**Problem:** Ask the user for a mass in kilograms and print the equivalent energy in joules using `E = mc²`.
+
+**How I solved it:**
+1. I used `input()` and converted the answer to an integer with `int()`, because `input()` returns a string and strings can't be multiplied.
+2. I stored the speed of light, `300000000` m/s, in the variable `c`.
+3. I calculated the energy with `m * c ** 2`. The `**` operator is the power, and it applies only to `c`.
+4. I printed the result in the format `E: <number>`.
+
+**Tests I ran:**
+- `1` prints `E: 90000000000000000`
+- `14` prints `E: 1260000000000000000`
+- `50` prints `E: 4500000000000000000`
+
+**What I learned:** `^` is not the power operator in Python, `**` is. Parentheses change the meaning of a formula, so `(m*c)**2` is not the same as `m*c**2`. I also learned to compare my output with the demo character by character.
